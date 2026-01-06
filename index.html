@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Soleyman el-Halaby</title>
+
+      <!-- mobile -->
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+  />
+  
+  <!-- CSS externe -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="intro.css" />
+
+  <!-- Importmap Three.js -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.155.0/build/three.module.js",
+      "GLTFLoader": "https://unpkg.com/three@0.155.0/examples/jsm/loaders/GLTFLoader.js",
+      "OrbitControls": "https://unpkg.com/three@0.155.0/examples/jsm/controls/OrbitControls.js",
+      "Sky": "https://unpkg.com/three@0.155.0/examples/jsm/objects/Sky.js"
+    }
+  }
+  </script>
+</head>
+<body>
+<div id="overlay">
+  <div id="introCard">
+    <h1>Souleyman el-Haleby</h1>
+<p>
+Ce site propose une exploration des différentes facettes du personnage de Soleyman el-Halaby et s’inscrit dans une démarche de relecture critique interrogeant les enjeux scénaristiques et historiographiques de sa représentation, afin de réexaminer la relation entre l’individu historique et le personnage tel qu’il a été construit par les récits.
+<br><br>
+    <div id="loader">
+      <div id="loadingBar">
+        <div id="loadingBarFill"></div>
+      </div>
+      <div id="loadingText">Chargement… 0%</div>
+    </div>
+
+    <button id="startButton" style="display:none;" disabled>Start</button>
+  </div>
+</div>
+
+
+  <!-- PANEL UI GAUCHE (caché au début) -->
+  <div id="uiPanel">
+    <button id="btn-elhalaby"><span>L'étudiant syrien</span></button>
+    <button id="btn-assassin"><span>L'assassin fanatique</span></button>
+    <button id="btn-martyr"><span>Le martyr</span></button>
+    <button id="btn-hero"><span>Le héros</span></button>
+    <button id="btn-body"><span>Le corps</span></button>
+    <button id="btn-human"><span>Reste humain</span></button>
+    <button id="btn-museum"><span>Corps muséalisé</span></button>
+   
+  </div>
+
+  <!-- JS principal -->
+   
+  <script type="module" src="main.js"></script>
+</body>
+</html>

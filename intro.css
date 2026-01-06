@@ -1,0 +1,78 @@
+/* Intro overlay + loader (override léger) */
+
+#overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 1);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#introCard {
+  width: min(560px, calc(100vw - 32px));
+  background: #ffffff;
+  color: #000000;
+  border-radius: 12px;
+  padding: 40px 40px 40px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.45);
+  text-align: center;
+}
+
+#introCard h1 {
+  margin: 0 0 20px;
+  font-size: 32px;
+  line-height: 1.15;
+}
+
+#introCard p {
+  margin: 0 0 20px;
+  font-size: 20px;
+  line-height: 1.45;
+  opacity: 0.85;
+}
+
+#loader {
+  margin: 10px 0 6px;
+}
+
+#loadingBar {
+  height: 10px;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.08);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+#loadingBarFill {
+  height: 100%;
+  width: 0%;
+  background: #000;
+  border-radius: 999px;
+  transition: width 120ms linear;
+}
+
+#loadingText {
+  margin-top: 8px;
+  font-size: 12px;
+  letter-spacing: 0.2px;
+  opacity: 0.75;
+}
+
+#startButton {
+  margin-top: 14px;
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  background: #000;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+#startButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
